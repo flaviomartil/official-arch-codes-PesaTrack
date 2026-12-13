@@ -1,6 +1,6 @@
 # PesaTrack
 
-![CI](https://github.com/official-arch-codes/pesa_track/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/official-arch-codes/PesaTrack/actions/workflows/ci.yml/badge.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An open source, offline-first expense tracker for Kenya. Paste your M-Pesa
@@ -29,8 +29,8 @@ analytics.
 ### Run it
 
 ```bash
-git clone https://github.com/official-arch-codes/pesa_track.git
-cd pesa_track
+git clone https://github.com/official-arch-codes/PesaTrack.git
+cd PesaTrack
 flutter create . --org com.officialarchcodes --project-name pesa_track
 flutter pub get
 flutter run
